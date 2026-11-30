@@ -1,0 +1,75 @@
+{
+  "ska_mid1_interferom": {
+    "status": "ok",
+    "observed_volume_Mpc3": 710471196382.6,
+    "queried_volume_Mpc3": 694510281986.29,
+    "supported_volume_fraction": 0.9775347480973532,
+    "supported_mode_fraction_queried_z": 0.9946113193591617,
+    "status_counts": {
+      "ok": 524,
+      "out_of_band": 29,
+      "outside_redshift_support": 9
+    },
+    "spline_fallback_quadrature_nodes": 0,
+    "spline_fallback_mode_weight_fraction": 0.0,
+    "spline_max_abs_relative_A_change": 0.23997141369584873
+  },
+  "chime_icyl": {
+    "status": "ok",
+    "observed_volume_Mpc3": 500916543305.09247,
+    "queried_volume_Mpc3": 499481107157.8353,
+    "supported_volume_fraction": 0.9971343806339754,
+    "supported_mode_fraction_queried_z": 0.998679147995191,
+    "status_counts": {
+      "ok": 356,
+      "out_of_band": 29
+    },
+    "spline_fallback_quadrature_nodes": 33,
+    "spline_fallback_mode_weight_fraction": 7.731722568118379e-08,
+    "spline_max_abs_relative_A_change": 0.998213485297856
+  },
+  "hirax_interferom": {
+    "status": "ok",
+    "observed_volume_Mpc3": 413285815003.10614,
+    "queried_volume_Mpc3": 412101495167.93005,
+    "supported_volume_fraction": 0.9811394777660881,
+    "supported_mode_fraction_queried_z": 0.9852473436367616,
+    "status_counts": {
+      "ok": 350,
+      "out_of_band": 29,
+      "outside_z_sigma_support": 6
+    },
+    "spline_fallback_quadrature_nodes": 708,
+    "spline_fallback_mode_weight_fraction": 1.0177537576998871e-06,
+    "spline_max_abs_relative_A_change": 0.9998758402070117
+  },
+  "tianlai_icyl": {
+    "status": "ok",
+    "observed_volume_Mpc3": 93788914121.49321,
+    "queried_volume_Mpc3": 93703829470.42873,
+    "supported_volume_fraction": 0.9948993253268871,
+    "supported_mode_fraction_queried_z": 0.9957597059797351,
+    "status_counts": {
+      "ok": 217,
+      "out_of_band": 29,
+      "outside_z_sigma_support": 3
+    },
+    "spline_fallback_quadrature_nodes": 9290,
+    "spline_fallback_mode_weight_fraction": 4.697841204751231e-05,
+    "spline_max_abs_relative_A_change": 0.9999803979680302
+  },
+  "meerkat_b1_interferom": {
+    "status": "ok",
+    "observed_volume_Mpc3": 40767788514.34127,
+    "queried_volume_Mpc3": 40736842253.63102,
+    "supported_volume_fraction": 0.9992409139215545,
+    "supported_mode_fraction_queried_z": 0.9988095414934136,
+    "status_counts": {
+      "ok": 212,
+      "out_of_band": 29
+    },
+    "spline_fallback_quadrature_nodes": 0,
+    "spline_fallback_mode_weight_fraction": 0.0,
+    "spline_max_abs_relative_A_change": 0.25960329826485057
+  }
+}
